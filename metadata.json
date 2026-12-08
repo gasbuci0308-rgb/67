@@ -1,0 +1,6 @@
+{
+  "name": "Operación Clandestina: Resistencia 1976-1981",
+  "description": "Documento de Diseño de Juego (GDD) y prototipo táctico interactivo de terror psicológico e infiltración ambientado en Argentina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
